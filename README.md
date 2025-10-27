@@ -56,5 +56,5 @@ O script foi capaz de popular a tabela principal com **15.000.000 de registros**
 
 Feito por Lucas Gabriel Gois Oliveira 
 
-* **LinkedIn:** [https://www.linkedin.com/in/seu-usuario/](https://www.linkedin.com/in/seu-usuario/)
-* **GitHub:** [https://github.com/seu-usuario](https://github.com/seu-usuario)
+* **LinkedIn:** [https://www.linkedin.com/in/seu-usuario/](www.linkedin.com/in/lucas-gabriel-8a1a8b172)
+* **GitHub:** [https://github.com/seu-usuario](https://github.com/Fatalibgol)
